@@ -1,0 +1,6 @@
+{
+  "name": "SonifyLab",
+  "description": "Spatial audio graph, CSV data chart, and STEM diagram explorer for blind and low-vision learners.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
